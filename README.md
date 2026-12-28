@@ -64,7 +64,7 @@
 
   Cuando creamos una cuenta de [Paybook Sync] se nos proporcionó una API Key, por ejemplo:
   ```
-  api_key = 7767a4a04f990e9231bafc949e8ca08a
+  api_key = <API_KEY>
   ```
  Al crear tu cuenta se te proporcionan dos API Keys: ***Producción*** & ***Sandbox***. Las cuales tienen el mismo proposito, ambas nos permiten implementar **Paybook Sync**, pero ***Sandbox*** nos permite hacerlo sin la necesidad de tener credenciales reales de bancos o el SAT.
   
@@ -241,7 +241,7 @@ token = Sync.auth(
 #### Respuesta:
 ```python
   print(token)
-  # Imprime: { token: "d5b33dcf996ac34fd2fa56782d72bff6"}
+  # Imprime: { token: "<TOKEN>"}
 ```
 >Puedes ver más acerca de cada uno en [recursos y ejemplos](#recursos-y-ejemplos).
 
